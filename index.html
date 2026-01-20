@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recipe Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="top-bar__inner">
+        <h1 class="page-title" id="pageTitle">Favourite Recipes of The Week</h1>
+      </div>
+    </header>
+
+    <main class="main" id="app" aria-live="polite"></main>
+
+    <nav class="bottom-nav" aria-label="Primary">
+      <button class="nav-btn" data-route="#/home" aria-label="Home">
+        <span class="icon" aria-hidden="true">🏠</span>
+      </button>
+      <button class="nav-btn" data-route="#/search" aria-label="Search">
+        <span class="icon" aria-hidden="true">🔍</span>
+      </button>
+      <button class="nav-btn nav-btn--plus" data-route="#/add" aria-label="Add recipe">
+        <span class="icon" aria-hidden="true">＋</span>
+      </button>
+      <button class="nav-btn" data-route="#/profile" aria-label="Profile">
+        <span class="icon" aria-hidden="true">👤</span>
+      </button>
+      <button class="nav-btn" data-route="#/saved" aria-label="Saved recipes">
+        <span class="icon" aria-hidden="true">🔖</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="utils.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
